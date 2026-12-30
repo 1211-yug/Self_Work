@@ -1,16 +1,44 @@
-# React + Vite
+# Yaadeinverse – Goodbye 2026, Hello 2027
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A New Year website built with React and Vite. It counts down to 2027, and at midnight it switches to a celebration page with a Memory Wall.
 
-Currently, two official plugins are available:
+## Connect With Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Live Demo : [Live Demo](https://yaadeinverse.netlify.app/)
+- LinkedIn: [Yug Patel](https://www.linkedin.com/in/yug-patel-bb5b0a362)
+- GitHub: [1211-yug](https://github.com/1211-yug)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Live countdown in days, hours, minutes and seconds
+- Automatic switch to the New Year page at midnight on 1 January 2027 (your device's local time)
+- Add a favourite photo on the countdown page
+- Memory Wall (unlocks in 2027) to add photos with captions and remove them
+- Confetti animation
+- Responsive design
 
-## Expanding the ESLint configuration
+> Photos and captions are not uploaded anywhere. They stay in the browser and are cleared when the page is refreshed.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React 19
+- Vite
+- CSS3 (Grid, Flexbox, animations)
+
+## Getting Started
+
+```bash
+git clone https://github.com/1211-yug/yaadeinverse.git
+cd yaadeinverse
+npm install
+npm run dev
+```
+
+Then open the local URL shown in the terminal.
+
+## What I Learned
+
+- Using `useState`, `useEffect` and `useRef`
+- Building a countdown timer and cleaning up intervals
+- Conditional rendering
+- Previewing images with object URLs
